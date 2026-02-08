@@ -12,6 +12,10 @@ Themes for GNOME Terminal
 - Base2Tone Space
 - Broadcast
 - Foxnightly
+- Dark Pastel
+- Dracula
+- GitHub Dark
+- Google Dark
 
 ### Themes from **Gogh**
 
