@@ -1,7 +1,4 @@
 [/]
-default='28d07fd7-a5ba-459e-93c1-ae278df0c52f'
-list=['28d07fd7-a5ba-459e-93c1-ae278df0c52f', '024471f6-3484-4055-9645-cd8f7cb3234d', 'cca48fa9-ad83-4456-b233-fdd903b1deff', '0a680ea0-d3b3-421c-9722-23c939a00513', '9f32cea8-758b-465e-b682-b19820c728a0', '4580c255-9525-4823-b36c-f2060da0e67a', 'b602eb61-3098-44d6-9fc7-c5df9e026f7c', 'e0bb249c-ec99-4069-a10e-dbf89a36f045', '57d0ed10-5e52-4bc1-ad8c-cf71920e9fb1', '03db73aa-5464-4cb7-b76f-920b3a78143f', 'bb2f4493-bc26-4782-9993-308f35654ad3']
-
 [:024471f6-3484-4055-9645-cd8f7cb3234d]
 cursor-shape='ibeam'
 default-size-rows=25
@@ -28,6 +25,15 @@ font='JetBrains Mono 12'
 palette=['rgb(13,17,23)', 'rgb(195,36,36)', 'rgb(36,195,145)', 'rgb(195,169,36)', 'rgb(36,85,195)', 'rgb(194,36,195)', 'rgb(36,186,195)', 'rgb(232,236,242)', 'rgb(59,77,104)', 'rgb(217,48,48)', 'rgb(48,217,164)', 'rgb(217,189,48)', 'rgb(48,99,217)', 'rgb(217,48,217)', 'rgb(48,209,217)', 'rgb(255,255,255)']
 visible-name='Arc Dark'
 
+[:41ee6c77-8789-422d-bf22-5a3dcfcc6f4d]
+default-size-rows=25
+font='JetBrains Mono 12'
+highlight-colors-set=true
+palette=['rgb(0,0,0)', 'rgb(247,129,102)', 'rgb(86,211,100)', 'rgb(227,179,65)', 'rgb(108,164,248)', 'rgb(219,97,162)', 'rgb(43,116,137)', 'rgb(255,255,255)', 'rgb(77,77,77)', 'rgb(247,129,102)', 'rgb(83,211,100)', 'rgb(255,206,81)', 'rgb(108,164,248)', 'rgb(219,97,162)', 'rgb(43,116,137)', 'rgb(255,255,255)']
+use-theme-transparency=true
+use-transparent-background=false
+visible-name='GitHub Dark'
+
 [:4580c255-9525-4823-b36c-f2060da0e67a]
 cursor-shape='ibeam'
 default-size-rows=25
@@ -35,11 +41,23 @@ font='JetBrains Mono 12'
 palette=['rgb(0,0,0)', 'rgb(255,0,0)', 'rgb(56,222,33)', 'rgb(255,229,10)', 'rgb(20,96,210)', 'rgb(255,0,93)', 'rgb(0,187,187)', 'rgb(187,187,187)', 'rgb(85,85,85)', 'rgb(244,14,23)', 'rgb(59,208,29)', 'rgb(237,200,9)', 'rgb(85,85,255)', 'rgb(255,85,255)', 'rgb(106,227,250)', 'rgb(255,255,255)']
 visible-name='Cobalt 2'
 
+[:486a4fa9-50ac-4e52-a32b-c337ecf71015]
+default-size-rows=25
+font='JetBrains Mono 12'
+palette=['rgb(0,0,0)', 'rgb(255,85,85)', 'rgb(85,255,85)', 'rgb(255,255,85)', 'rgb(85,85,255)', 'rgb(255,85,255)', 'rgb(85,255,255)', 'rgb(187,187,187)', 'rgb(85,85,85)', 'rgb(255,85,85)', 'rgb(85,255,85)', 'rgb(255,255,85)', 'rgb(85,85,255)', 'rgb(255,85,255)', 'rgb(85,255,255)', 'rgb(255,255,255)']
+visible-name='Dark Pastel'
+
 [:57d0ed10-5e52-4bc1-ad8c-cf71920e9fb1]
 default-size-rows=25
 font='JetBrains Mono 12'
 palette=['rgb(36,36,46)', 'rgb(118,118,244)', 'rgb(236,115,54)', 'rgb(254,140,82)', 'rgb(118,118,147)', 'rgb(236,115,54)', 'rgb(138,138,173)', 'rgb(161,161,181)', 'rgb(91,91,118)', 'rgb(243,123,63)', 'rgb(51,51,66)', 'rgb(81,81,103)', 'rgb(115,115,145)', 'rgb(206,206,227)', 'rgb(230,110,51)', 'rgb(235,235,255)']
 visible-name='Base2Tone Space'
+
+[:7030a9af-3fd7-43d9-913f-ac73c3286a72]
+default-size-rows=25
+font='JetBrains Mono 12'
+palette=['rgb(32,33,36)', 'rgb(234,67,53)', 'rgb(52,168,83)', 'rgb(251,188,4)', 'rgb(66,133,244)', 'rgb(161,66,244)', 'rgb(36,193,224)', 'rgb(232,234,237)', 'rgb(95,99,104)', 'rgb(234,67,53)', 'rgb(52,168,83)', 'rgb(251,188,4)', 'rgb(66,133,244)', 'rgb(161,66,244)', 'rgb(36,193,224)', 'rgb(255,255,255)']
+visible-name='Google Dark'
 
 [:9f32cea8-758b-465e-b682-b19820c728a0]
 cursor-shape='ibeam'
@@ -60,6 +78,12 @@ default-size-rows=25
 font='JetBrains Mono 12'
 palette=['rgb(42,42,46)', 'rgb(185,142,255)', 'rgb(255,125,233)', 'rgb(114,159,207)', 'rgb(102,160,91)', 'rgb(117,80,123)', 'rgb(172,172,174)', 'rgb(255,255,255)', 'rgb(164,0,0)', 'rgb(191,64,64)', 'rgb(102,160,91)', 'rgb(255,184,108)', 'rgb(114,159,207)', 'rgb(143,89,2)', 'rgb(196,160,0)', 'rgb(92,53,102)']
 visible-name='Foxnightly'
+
+[:bebce214-5a7e-427d-b0db-e10455865919]
+default-size-rows=25
+font='JetBrains Mono 12'
+palette=['rgb(38,38,38)', 'rgb(230,71,71)', 'rgb(66,230,108)', 'rgb(228,243,74)', 'rgb(155,107,223)', 'rgb(227,86,167)', 'rgb(117,215,236)', 'rgb(248,248,242)', 'rgb(122,122,122)', 'rgb(255,85,85)', 'rgb(80,250,123)', 'rgb(241,250,140)', 'rgb(189,147,249)', 'rgb(255,121,198)', 'rgb(139,233,253)', 'rgb(249,249,251)']
+visible-name='Dracula'
 
 [:cca48fa9-ad83-4456-b233-fdd903b1deff]
 cursor-shape='ibeam'
