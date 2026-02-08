@@ -16,6 +16,14 @@ Themes for GNOME Terminal
 - Dracula
 - GitHub Dark
 - Google Dark
+- Gogh
+- Gotham
+- Grape
+- Highway
+- Monkay Pro
+- Night Owl
+- One Dark
+- Panda
 
 ### Themes from **Gogh**
 
