@@ -33,7 +33,7 @@ Themes for GNOME Terminal
 
 # 💻 How to use
 ```bash
-chmox +x colors.sh
+chmod +x colors.sh
 bash colors.sh
 ```
 ```bash
